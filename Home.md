@@ -14,3 +14,4 @@
 ## LBA Porject
 - [Weight Uncertainty in Neural Networks](https://arxiv.org/pdf/1505.05424.pdf)
 - [Uncertainty in Deep Learning](https://mlg.eng.cam.ac.uk/yarin/thesis/thesis.pdf)
+- [Variational Inference, Kor](https://hyeongminlee.github.io/post/bnn003_vi/)
