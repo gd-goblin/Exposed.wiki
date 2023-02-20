@@ -12,4 +12,5 @@
 - [Accelerating Reinforcement Learning with Learned Skill Priors (CoRL 2020)](https://arxiv.org/pdf/2010.11944.pdf)
 
 ## LBA Porject
+- [Weight Uncertainty in Neural Networks](https://arxiv.org/pdf/1505.05424.pdf)
 - [Uncertainty in Deep Learning](https://mlg.eng.cam.ac.uk/yarin/thesis/thesis.pdf)
